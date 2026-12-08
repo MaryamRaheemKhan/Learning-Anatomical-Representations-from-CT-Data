@@ -1,0 +1,6 @@
+grid_spacing_mm: 3.0     # 2x coarser than the data: fits 69 shapes in RAM, same resolution as the planned VAE
+grid_margin_mm: 10.0     # empty space between the farthest training voxel and the grid edge
+grid_multiple: 8         # grid size rounded up to a multiple of 8 (convenient for conv nets later)
+k_eval: [0, 1, 2, 3, 5, 10, 20, 40, 65]   # numbers of modes to evaluate; 0 = mean shape only
+n_samples: 100
+seed: 0
