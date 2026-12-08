@@ -1,0 +1,4 @@
+organ: liver
+target_spacing_mm: 1.5      # dataset is already 1.5 mm;
+crop_margin_mm: 10.0        # empty border kept around the organ after cropping
+min_largest_frac: 0.95      # exclude if >5% of the mask lies outside the largest component
