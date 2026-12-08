@@ -1,0 +1,11 @@
+# data and model artifacts never go into git
+data/
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.pt
+*.ckpt
+# python / jupyter clutter
+__pycache__/
+.ipynb_checkpoints/

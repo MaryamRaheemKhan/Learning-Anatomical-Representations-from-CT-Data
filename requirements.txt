@@ -1,0 +1,10 @@
+nibabel
+SimpleITK
+scikit-image
+scipy
+pandas
+matplotlib
+plotly
+pyyaml
+tqdm
+pytest
